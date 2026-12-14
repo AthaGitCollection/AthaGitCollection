@@ -13,7 +13,7 @@
 ---
 
 <p>
-  <a href="https://github.com/AthaGitCollection?tab=followers"><img src="https://img.shields.io/github/followers/AthaGitCollection?style=for-the-badge&logo=github&label=FOLLOW&color=1E90FF" /></a>
+  <a <a href="https://github.com/AthaGitCollection"><img src="https://img.shields.io/badge/GITHUB-AthaGitCollection-1E90FF?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://youtube.com/@AthaRasyaStudy"><img src="https://img.shields.io/badge/YOUTUBE-AthaRasyaStudy-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
   <a href="https://instagram.com/athrsya_"><img src="https://img.shields.io/badge/INSTAGRAM-athrsya__-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/atharasya-study-4442a7456/"><img src="https://img.shields.io/badge/LINKEDIN-Atha%20Rasya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
