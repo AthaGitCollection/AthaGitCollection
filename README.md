@@ -44,7 +44,7 @@
 | Languages | Java, PHP, HTML, CSS |
 | Database | MySQL |
 | Tools | Git, GitHub, VS Code, Laragon, Figma |
-| OS | Ubuntu (Linux) |
+| OS | Ubuntu (Linux), Currently using windows |
 | Learning | OOP, Data Structures, Web Design |
 
 ---
